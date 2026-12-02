@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page introuvable – Proxi Dombasle</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fffaf5">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+  .nf { min-height: 100vh; display: grid; place-items: center; padding: calc(var(--nav-height) + 40px) 0 80px; text-align: center; }
+  .nf-sign { width: clamp(120px, 28vw, 180px); height: auto; margin: 0 auto 28px; display: block; transform: rotate(-8deg); }
+  .nf-code { font-family: var(--font-display); font-weight: 700; font-size: clamp(4rem, 14vw, 7.5rem); line-height: 1; color: var(--color-primary); margin: 0 0 8px; }
+  .nf h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  .nf p { max-width: 46ch; margin: 0 auto 1em; }
+  .nf-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px; }
+  .nf-links { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: center; font-size: 0.95rem; }
+  .nf-links a { color: var(--color-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .nf-sign { animation: swing 2.4s ease-in-out infinite alternate; transform-origin: 50% 0; }
+    @keyframes swing { from { transform: rotate(-8deg); } to { transform: rotate(6deg); } }
+  }
+</style>
+</head>
+<body>
+<header class="site-header is-scrolled">
+  <div class="container">
+    <a href="/" class="brand" aria-label="Proxi Dombasle – accueil">
+      <img src="/images/logo-proxi.png" alt="Proxi Dombasle" class="brand-logo">
+    </a>
+    <a href="/" class="btn btn-ghost" style="margin-left:auto">← Retour au site</a>
+  </div>
+</header>
+
+<main class="nf" id="main">
+  <div class="container">
+    <svg class="nf-sign" viewBox="0 0 64 64" aria-hidden="true">
+      <rect x="1" y="7" width="56" height="56" rx="15" fill="#801c55"/>
+      <path d="M21.5 51.5V21.5H31a8.25 8.25 0 0 1 0 16.5H21.5" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="53.5" cy="10.5" r="9.5" fill="#afca0b"/>
+    </svg>
+    <p class="nf-code">404</p>
+    <h1>Ce rayon n'existe pas</h1>
+    <p>La page que vous cherchez a été déplacée ou n'a jamais existé. Pas de panique : le magasin, lui, est bien ouvert 7j/7.</p>
+    <div class="nf-actions">
+      <a href="/" class="btn btn-primary">Retour à l'accueil</a>
+      <a href="tel:+33753482488" class="btn btn-ghost">Appeler le 07 53 48 24 88</a>
+    </div>
+    <nav class="nf-links" aria-label="Raccourcis">
+      <a href="/#services">Nos services</a>
+      <a href="/#galerie">La galerie</a>
+      <a href="/#contact">Adresse et contact</a>
+    </nav>
+  </div>
+</main>
+</body>
+</html>
